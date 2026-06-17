@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>imtihon 2oy</title>
+    <style>
+        body {
+            background-color: #cac5c5;
+
+        }
+
+        .container {
+            width: 1440px;
+            height: 2525px;
+            background-color: #dfd9d9;
+            margin: 100px auto;
+
+        }
+
+        .header {
+            width: 1440px;
+            height: 700px;
+            background: #014E56;
+            position: relative;
+        }
+
+        .quti1 {
+            width: 1440px;
+            height: 70px;
+            background: #014E56;
+            display: flex;
+            align-items: center;
+        }
+
+        .quti2 {
+            width: 1440px;
+            height: 500px;
+            background: #014E56;
+            margin-top: 120px;
+        }
+
+        .box1 {
+            width: 1110px;
+            height: 48px;
+            background: #014E56;
+            margin-top: 20px;
+            margin-left: 150px;
+        }
+
+        .box2 {
+            width: 1110px;
+            height: 200px;
+            background: #014E56;
+
+            margin-top: 50px;
+            margin-left: 150px;
+            display: flex;
+
+
+
+        }
+
+        .header_box1 {
+            width: 380px;
+            height: 40px;
+            background: #014E56;
+            margin-top: 4px;
+            top: 77px;
+            left: 165px;
+        }
+
+        .header_box2 {
+            width: 153px;
+            height: 48px;
+            margin-top: -25px;
+            margin-left: 950px;
+            text-align: center;
+        }
+
+        button {
+            width: 153px;
+            height: 48px;
+            font-size: 18px;
+            border-radius: 24px;
+            border-style: solid;
+            border-width: 4px;
+            margin-top: 8px;
+            font-weight: 700px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            margin-top: -75px;
+            margin-left: 200px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav ul li a:hover {
+            color: #b7aeae;
+        }
+
+        h1 {
+            color: #fff;
+            font-size: 40px;
+            margin-left: 20px;
+        }
+
+        .header_box3 {
+            width: 635px;
+            height: 200px;
+            background: #014E56;
+
+            margin-top: -20px;
+        }
+
+        .size {
+            font-size: 100px;
+            font-weight: bold;
+        }
+
+        .header_box4 {
+            width: 445px;
+            height: 195px;
+            background: #014E56;
+
+
+        }
+
+        p {
+            font-size: 22px;
+            color: white;
+        }
+
+        .main {
+            width: 1440px;
+            height: 684px;
+            background: #012F34;
+            opacity: 1;
+            display: flex;
+        }
+
+        .main_quti {
+            width: 1110px;
+            height: 404px;
+            margin-top: 130px;
+            margin-left: 165px;
+            opacity: 1;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .main_box1 {
+            width: 445px;
+            height: 202px;
+            margin-top: -50px;
+            opacity: 1;
+        }
+
+        .main2 {
+            width: 1440px;
+            height: 745px;
+            background: #004047;
+            top: 1384px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+
+        }
+
+        .h1 {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 48px;
+        }
+
+        .person3 {
+            width: 1110px;
+            height: 313px;
+            background: #004047;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .text_photo1 {
+            width: 350px;
+            height: 313px;
+            background: #004047;
+            text-align: center;
+        }
+
+        .text_photo2 {
+            width: 350px;
+            height: 313px;
+            background: #004047;
+            text-align: center;
+        }
+
+        .text_photo3 {
+            width: 350px;
+            height: 313px;
+            background: #004047;
+            text-align: center;
+        }
+
+        .sizze {
+            font-size: 30px;
+            color: #79C8C7;
+
+        }
+
+        i {
+            color: white;
+        }
+
+        .footer1 {
+            width: 1440px;
+            height: 200px;
+            background: rgba(246, 126, 126, 1);
+            display: flex;
+            position: relative;
+        }
+
+        .big_contact {
+            width: 917px;
+            height: 48px;
+            margin-top: 76px;
+            text-align: center;
+            display: flex;
+            justify-content: space-between;
+        }
+        .footer2{
+            width: 1440px;
+            height: 196px;
+            background: rgba(0, 37, 41, 1);
+            display: flex;
+        }
+        .small_footer{
+            width: 1110px;
+            height: 100px;
+          background: rgba(0, 37, 41, 1);
+            margin-top: 48px;
+            margin-left: 165px;
+           display: flex;
+           
+        }
+        .footer_item1{
+            width: 730px;
+            height: 100px;
+         background: rgba(0, 37, 41, 1);
+             display: flex;
+             justify-content: space-evenly;
+             align-items: center;
+            
+        }
+        strong{
+            color:  rgb(192, 185, 185);
+        }
+        @media (max-width: 1440px) {
+            .container {
+                width: 100%;
+                height: auto;
+            }
+
+            .header,
+            .main,
+            .main2,
+            .footer1,
+            .footer2 {
+                width: 100%;
+                height: auto;
+            }
+
+            .quti1,
+            .quti2,
+            .box1,
+            .box2,
+            .header_box1,
+            .header_box2,
+            .header_box3,
+            .header_box4,
+            .main_quti,
+            .main_box1,
+            .person3,
+            .text_photo1,
+            .text_photo2,
+            .text_photo3,
+            .big_contact,
+            .small_footer,
+            .footer_item1 {
+                width: 100%;
+                height: auto;
+                margin-left: 0;
+                margin-top: 0;
+                text-align: center;
+                display: block;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="quti1">
+                <div class="box1">
+                    <div class="header_box1">
+                        <h1>myteam</h1>
+                        <nav><br>
+                            <ul>
+                                <li><a href="#">home</a></li>
+                                <li><a href="#">about </a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="header_box2">
+                        <button style="color: white;background: rgba(1, 78, 86, 1);
+ border-color: white; 
+">contact us</button>
+                    </div>
+                </div>
+            </div>
+            <div class="quti2">
+                <div class="box2">
+                    <div class="header_box3">
+                        <h1 class="size">Find the <br> best <strong style="color:#F67E7E;">talent</strong></h1>
+                    </div>
+                    <div class="header_box4">
+                        <p><br><br><br><br><br>Finding the right people and building high <br> performing teams can be
+                            hard. Most companies <br> aren’t tapping into the abundance of global talent. <br> We’re
+                            about to change that.</p>
+                    </div>
+                </div>
+                <div class="img1">
+                    <img src="/disk-left.png" alt="" style="margin-top: -170px; ">
+                </div>
+                <div class="img2">
+                    <img src="/disk-bottom.png" alt="" style=" margin-top: 175px; margin-left: 800px;">
+                </div>
+            </div>
+        </div>
+
+        <div class="main">
+            <div class="main_quti">
+                <div class="main_box1">
+                    <h1 style="color: #fa9a9a; font-size: 60px;">__</h1>
+                    <h1 style="font-size: 48px;">Build & manage distributed teams <br> like no one else.</h1>
+                </div>
+                <div class="main_box2">
+                    <img src="/Group 17.png" alt="">
+                </div>
+
+            </div>
+            <img src="/Group 8.png" alt="" style="width: 100px; height: 244px; margin-top: 440px; margin-left: 100px;">
+        </div>
+        <div class="main2">
+            <div class="h1">
+                <h1>Delivering real results for top <br>companies. Some of our <strong style="color:  #79C8C7;">success
+                        stories.</strong> </h1>
+            </div>
+            <div class="person3">
+                <div class="text_photo1">
+                    <p> “The team perfectly fit the specialized skill set required. They focused on the most essential
+                        features helping us launch the platform eight months faster than planned.”</p>
+                    <strong class="sizze">Kady Baker</strong> <br>
+                    <i>Co-founder of MyPhysio</i> <br><br>
+                    <img src="/user-kady@2x.png" alt="">
+                </div>
+                <div class="text_photo2">
+                    <p> “We needed to automate our entire onboarding process. The team came in and built out the whole
+                        journey. Since going live, user retention has gone through the roof!”</p>
+                    <strong class="sizze">Aiysha Reese</strong> <br>
+                    <i>Founder of Manage</i> <br><br>
+                    <img src="/user-aiysha.png" alt="">
+                </div>
+                <div class="text_photo3">
+                    <p> “Amazing. Our team helped us build an app that delivered a new experience for hiring a physio.
+                        The launch was an instant success with 100k downloads in the first month.”</p>
+                    <strong class="sizze">Arthur Clarke</strong> <br>
+                    <i>Co-founder of MyPhysio</i> <br><br>
+                    <img src="/user-arthur.png" alt="">
+                </div>
+            </div>
+            <img src="/deliver-right-bg.png" alt=""
+                style="margin-right: 1290px; margin-top: -645px; position: absolute;">
+            <img src="/Group 8 (1).png" alt="" style="margin-top: 130px; margin-left: 1240px;">
+        </div>
+        <div class="footer1">
+            <img src="/Group 8 (2).png" alt="" style="margin-right: 100px;">
+            <div class="big_contact">
+                <h1 style="margin-top: -5px;font-size: 48px; color: rgba(1, 47, 52, 1);">Ready to get started?</h1>
+                <button
+                    style="color: rgba(1, 47, 52, 1); border-color:  rgba(1, 47, 52, 1); background: rgba(246, 126, 126, 1);">contact
+                    us</button>
+            </div>
+        </div>
+        <div class="footer2">
+              <div class="small_footer">
+                <div class="footer_item1">
+                    <h1 style="margin-top: -10px; ">myteam</h1>
+                      <br> <br><br><nav style="margin-left: -530px; margin-top: 100px;">
+                            <ul>
+                                <li><a href="#">home</a></li>
+                                <li><a href="#">about </a></li>
+                            </ul>
+                        </nav> 
+               
+                    <strong style="font-size: 15px; font-family: Livvic; margin-left:200px;">987  Hillcrest Lane <br>Irvine, CA <br>California 92714 <br>Call Us : 949-833-7432</strong>
+               </div>
+                <div class="footer_item3">
+                <img src="/Group 31.png" alt="" style="margin-left: 280px;">  
+                    <br><br><br>   <strong style="font-size: 15px; font-family: Livvic; margin-left: 150px;">Copyright 2020. All Rights Reserved</strong>
+                </div>
+              </div>
+        </div>
+    </div>
+</body>
+
+</html>
